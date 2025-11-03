@@ -1,0 +1,77 @@
+{
+  "name": "ESP32SensorLibrary",
+  "version": "1.0.0",
+  "description": "Comprehensive sensor library for ESP32 projects with automatic I2C detection",
+  "keywords": [
+    "esp32",
+    "sensors", 
+    "i2c",
+    "environmental",
+    "imu",
+    "power-management"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiwi85/sensor_library.git"
+  },
+  "authors": [
+    {
+      "name": "kiwi85",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/kiwi85/sensor_library",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": [
+    {
+      "name": "Adafruit BMP3XX Library",
+      "version": "^2.1.5"
+    },
+    {
+      "name": "ClosedCube HDC1080",
+      "version": "^1.3.2"
+    },
+    {
+      "name": "MPU9250_WE",
+      "version": "^1.2.12"
+    },
+    {
+      "name": "PMIC_BQ25896",
+      "version": "^0.1"
+    },
+    {
+      "name": "DHT12",
+      "version": "^0.5.1"
+    },
+    {
+      "name": "SHT85",
+      "version": "^0.6.2"
+    },
+    {
+      "name": "Adafruit BMP280 Library",
+      "version": "^2.6.8"
+    },
+    {
+      "name": "Adafruit BMP085 Library",
+      "version": "^1.2.4"
+    },
+    {
+      "name": "Arduino_BMI270_BMM150",
+      "version": "^1.2.1"
+    },
+    {
+      "name": "I2C MPU6886 IMU",
+      "version": "^1.0.0"
+    },
+    {
+      "name": "DFRobot_ENS160",
+      "version": "^1.0.1"
+    },
+    {
+      "name": "Adafruit Unified Sensor",
+      "version": "^1.1.15"
+    }
+  ]
+}
