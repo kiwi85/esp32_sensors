@@ -618,8 +618,8 @@ private:
     LogHelper& logHelper = LogHelper::getInstance(Serial, LogHelper::DEBUG_VERBOSE);
     SHT85 sht;
 public:
-    SensorSHT30(uint8_t address = 0x44) : SensorBase(address), sht(address) {  // Default I2C address for SHT30/SHT85
-        sht.begin(); 
+    SensorSHT30(uint8_t address = 0x44) : SensorBase(address), sht() {  // Default I2C address for SHT30/SHT85
+        sht.begin(address, &Wire); 
         if (sht.isConnected()) {
             available = true;
             logHelper.info("SHT30/SHT85 found and initialized");

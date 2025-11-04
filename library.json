@@ -26,6 +26,10 @@
   "platforms": "espressif32",
   "dependencies": [
     {
+      "name": "ArduinoJson",
+      "version": "^7.0.4"
+    },
+    {
       "name": "Adafruit BMP3XX Library",
       "version": "^2.1.5"
     },

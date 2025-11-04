@@ -253,20 +253,21 @@ void SensorManager::updateSensors() {
             continue;
         }
         
+        logHelper.info("📊 Reading values from sensor: %s", name.c_str());
         auto result = sensor->readValues();
         
         if (result.empty()) {
-            logHelper.warning("Sensor '%s' returned no values", name.c_str());
+            logHelper.warning("❌ Sensor '%s' returned NO VALUES - check I2C connection or initialization", name.c_str());
             continue;
         }
         
-        logHelper.verbose("Sensor '%s' returned %d values", name.c_str(), result.size());
+        logHelper.info("✅ Sensor '%s' returned %d values:", name.c_str(), result.size());
         
         for (auto& valuePair : result) {
             const std::string& key = valuePair.first;
             float value = valuePair.second;
             jsonDoc[name][key] = value; // Store in JSON document
-            logHelper.verbose("  %s: %.3f", key.c_str(), value);
+            logHelper.info("   📈 %s: %.3f", key.c_str(), value);
         }
     }
     
